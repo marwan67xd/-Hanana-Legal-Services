@@ -1,0 +1,44 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "services": "Services",
+    "blog": "Legal Insights",
+    "contact": "Contact",
+    "privacy": "Privacy Policy"
+  },
+  "common": {
+    "freeConsultation": "Free Consultation",
+    "bookConsultation": "Book a Consultation",
+    "bookFreeConsultation": "Book Free Consultation",
+    "learnMore": "Learn More",
+    "learnMoreAboutUs": "Learn More About Us",
+    "viewAllServices": "View All Services",
+    "callUs": "Call Us",
+    "whatsapp": "WhatsApp",
+    "line": "LINE",
+    "requestConsultation": "Request Consultation",
+    "language": "Language"
+  },
+  "footer": {
+    "quickLinks": "Quick Links",
+    "contactUs": "Contact Us",
+    "address": "Address",
+    "phone": "Phone",
+    "email": "Email",
+    "followUs": "Follow Us",
+    "rightsReserved": "All rights reserved.",
+    "disclaimer": "The content on this website is for general information purposes only and does not constitute legal advice. Contacting Hanana Legal Services does not create a lawyer-client relationship. Please consult with a qualified attorney for advice on your specific legal matter."
+  },
+  "cookie": {
+    "notice": "We use cookies to improve your experience and for analytics purposes in accordance with Thailand's PDPA. By continuing to use this site, you agree to our use of cookies.",
+    "seePolicy": "See our Privacy Policy",
+    "forMoreInfo": "for more information.",
+    "accept": "Accept",
+    "decline": "Decline"
+  },
+  "hero": {
+    "headline": "Professional Legal Advice",
+    "subheadline": "Hanana Legal Services provides trusted Bangkok counsel for local and international clients."
+  }
+}
